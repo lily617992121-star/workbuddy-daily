@@ -1,6 +1,8 @@
 # WorkBuddy Daily Skill
 
-A CodeBuddy skill that automates WorkBuddy web daily check-in and Buddy cat travel with an idempotent state machine.
+A CodeBuddy skill that automates WorkBuddy web daily check-in, computes the real consecutive check-in streak, and runs Buddy cat travel (claim rewards and dispatch trips) with an idempotent state machine.
+
+**Keywords:** WorkBuddy, 签到, 自动签到, 每日积分, 猫猫旅行, 派猫猫, 领取积分, 连续签到, CodeBuddy skill, scheduled task, Playwright automation.
 
 ## Structure
 

@@ -1,6 +1,6 @@
 ---
 name: workbuddy-daily
-description: Automate WorkBuddy web daily check-in and Buddy cat travel (claim rewards and dispatch trips) with an idempotent state machine. Use when the user asks to set up, run, debug, or schedule WorkBuddy daily points collection, cat travel, or a daily scheduled task for it.
+description: Automate WorkBuddy web daily check-in, real consecutive-streak tracking, and Buddy cat travel (claim rewards, dispatch trips) with an idempotent state machine. Use when the user asks for WorkBuddy 签到、自动签到、猫猫旅行、派猫猫、领取积分、每日积分、连续签到天数、定时任务、scheduled daily check-in, or debugging 401 login-state failures.
 ---
 
 # WorkBuddy Daily
