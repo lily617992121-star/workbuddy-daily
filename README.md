@@ -39,7 +39,7 @@ Copy `workbuddy-daily/` into `~/.codebuddy/skills/` (user scope) or `.codebuddy/
 
 3. Schedule it (Windows example at 10:30):
    ```cmd
-   schtasks /Create /TN "WorkBuddy Daily Checkin" /TR "\"C:\Users\admin\AppData\Local\Python\bin\python.exe\" \"<path>\scripts\daily.py\"" /SC DAILY /ST 10:30 /F
+   schtasks /Create /TN "WorkBuddy Daily Checkin" /TR "\"python.exe\" \"<path>\scripts\daily.py\"" /SC DAILY /ST 10:30 /F
    ```
 
 ## Security

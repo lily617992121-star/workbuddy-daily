@@ -1,6 +1,7 @@
 wb_storage_state.json
 report.txt
 history.log
+dist/
 __pycache__/
 *.py[cod]
 .DS_Store

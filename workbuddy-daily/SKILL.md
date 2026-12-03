@@ -16,7 +16,7 @@ This skill runs WorkBuddy web daily check-in and Buddy cat travel from a saved b
 3. **Read the report** ¡ª Results are written to `report.txt` and appended to `history.log` in the skill root directory.
 4. **Schedule it** ¡ª On Windows, create a daily task with `schtasks`, for example:
    ```cmd
-   schtasks /Create /TN "WorkBuddy Daily Checkin" /TR "\"C:\Users\admin\AppData\Local\Python\bin\python.exe\" \"<skill-dir>\scripts\daily.py\"" /SC DAILY /ST 10:30 /F
+   schtasks /Create /TN "WorkBuddy Daily Checkin" /TR "\"python.exe\" \"<skill-dir>\scripts\daily.py\"" /SC DAILY /ST 10:30 /F
    ```
    Also allow start on batteries:
    ```powershell
