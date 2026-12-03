@@ -1,5 +1,7 @@
 # WorkBuddy Daily Skill
 
+虽然工作日每天都有很大概率使用Work Buddy，但是还是有可能出现忘记打卡的情况，更别说周末的的时候完全不记得打开，打卡错过一天，那么连续打卡7天就无法完成，更别提14天和28天，所以自动签到的必要性不言而喻，猫猫的积分也别忘了，积少成多，虽然有效期只有7天但是能省一点儿是一点儿
+
 A CodeBuddy skill that automates WorkBuddy web daily check-in, computes the real consecutive check-in streak, and runs Buddy cat travel (claim rewards and dispatch trips) with an idempotent state machine.
 
 **Keywords:** WorkBuddy, 签到, 自动签到, 每日积分, 猫猫旅行, 派猫猫, 领取积分, 连续签到, CodeBuddy skill, scheduled task, Playwright automation.
