@@ -24,7 +24,12 @@ with sync_playwright() as p:
     page.goto(URL, wait_until="domcontentloaded", timeout=60000)
     print("请在打开的浏览器窗口中勾选协议并微信扫码登录...")
     for _ in range(100):
-        if page.evaluate(STATUS_JS) != 401:
+        try:
+            status = page.evaluate(STATUS_JS)
+        except Exception:
+            page.wait_for_timeout(1000)
+            continue
+        if status != 401:
             ctx.storage_state(path=STATE)
             print("登录态已保存到", STATE)
             break
